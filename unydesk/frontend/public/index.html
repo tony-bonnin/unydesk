@@ -91,12 +91,12 @@
 
     <section class="hero">
       <div>
-        <div class="eyebrow"><span>#</span>TRINITY Labs Remote Access</div>
+        <div class="eyebrow">TRINITY Labs Remote Access</div>
         <h1 class="slogan">Free Remote Access</h1>
         <p>
-          A lightweight remote-control broker built in Go for Alpine Linux, musl-friendly deployment,
-          and clean future integration with UnyPort. You can expose this instance through a generated
-          UnyDesk ID or keep a direct connection model with IP and port.
+          A lightweight remote-control broker built in Go for Alpine Linux musl-friendly deployment
+          and clean future integration with UnyPort You can expose this instance through a generated
+          UnyDesk ID or keep a direct connection model with IP and port
         </p>
         <div class="stats-strip">
           <div class="stat-block">
@@ -128,7 +128,7 @@
                 <button class="copy-btn" type="button" @click="copy(displayedPublicID(), 'id')" aria-label="Copy ID" title="Copy ID">
                   <i class="bi bi-copy"></i>
                 </button>
-                <span class="copy-feedback" :class="{ show: copiedField === 'id' }">ID copied!</span>
+                <span class="copy-feedback" :class="{ show: copiedField === 'id' }">ID copied</span>
               </div>
             </div>
           </div>
@@ -143,7 +143,7 @@
                 <button class="copy-btn" type="button" @click="rotateLocalHostPassword()" :disabled="hostPasswordBusy" aria-label="Generate new password" title="Generate new password">
                   <i class="fa-solid fa-rotate"></i>
                 </button>
-                <span class="copy-feedback" :class="{ show: copiedField === 'host-password' }">Password copied!</span>
+                <span class="copy-feedback" :class="{ show: copiedField === 'host-password' }">Password copied</span>
               </div>
             </div>
             <div class="session-status-line standalone-status-line" x-text="tr(hostPasswordNote())"></div>
@@ -165,7 +165,7 @@
       <aside class="panel-soft">
         <div class="download-reco">
           <strong x-text="tr(downloadTitle())"></strong>
-          <p>Detected in your browser. If needed, open the full download list.</p>
+          <p>Detected in your browser If needed open the full download list</p>
           <div class="download-actions">
             <a class="download-link" :class="{ secondary: downloadChoice.disabled }" :href="downloadChoice.disabled ? '#' : downloadChoice.href" :aria-disabled="downloadChoice.disabled || downloadChoice.href === '#' ? 'true' : 'false'">
               <i :class="downloadChoice.icon || 'fa-solid fa-download'"></i>
@@ -175,10 +175,10 @@
           </div>
           <div class="download-meta" x-text="tr(downloadChoice.meta)"></div>
           <div class="download-note">
-            Windows builds include metadata and <code>SHA256</code> checksums. SmartScreen warnings may still appear until code signing is enabled.
+            Windows builds include metadata and <code>SHA256</code> checksums SmartScreen warnings may still appear until code signing is enabled
           </div>
           <div class="download-note">
-            Quick host test:
+            Quick host test
             <code x-text="exampleCommand()"></code>
           </div>
         </div>
@@ -186,7 +186,7 @@
         <div class="standalone-card">
           <div class="connection-mode-head">
             <strong>Connect to Host</strong>
-            <span>Enter the remote UnyDesk ID and the password currently shown by the host binary on its local browser page.</span>
+            <span>Enter the remote UnyDesk ID and the password currently shown by the host binary on its local browser page</span>
           </div>
           <div class="standalone-form">
             <label class="auth-label">
