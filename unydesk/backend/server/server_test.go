@@ -41,7 +41,7 @@ func TestResolveRequestClientIPv4(t *testing.T) {
 			name: "explicit nginx client IP takes precedence",
 			headers: map[string]string{
 				"X-UnyDesk-Client-IP": "192.168.2.2",
-				"X-Forwarded-For":     "213.169.178.160",
+				"X-Forwarded-For":     "192.0.2.10",
 			},
 			remoteAddr: "10.0.0.2:42100",
 			want:       "192.168.2.2",
